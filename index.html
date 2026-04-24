@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lemlem Mamo - Programming Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Lemlem Mamo</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Lemlem Mamo</h1>
+            <p>Transitioning to Technology | Full Stack Developer</p>
+            <a href="#portfolio" class="cta-btn">View My Work</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I'm a passionate developer transitioning into the tech industry. I specialize in building responsive web applications and solving complex problems through code.</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="add-project-btn-container">
+                <button class="add-project-btn" onclick="toggleAddProjectForm()">+ Add Project</button>
+            </div>
+
+            <!-- Add Project Form -->
+            <form id="projectForm" class="project-form hidden">
+                <input type="text" placeholder="Project Title" id="projectTitle" required>
+                <textarea placeholder="Project Description" id="projectDesc" required></textarea>
+                
+                <div class="form-group">
+                    <label>Upload Project Image:</label>
+                    <input type="file" id="projectImage" accept="image/*">
+                    <img id="imagePreview" class="image-preview hidden" alt="Preview">
+                </div>
+
+                <div class="form-group">
+                    <label>Upload Project File (PDF, ZIP, etc):</label>
+                    <input type="file" id="projectFile">
+                    <span id="fileInfo" class="file-info"></span>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="submit-btn">Add Project</button>
+                    <button type="button" class="cancel-btn" onclick="toggleAddProjectForm()">Cancel</button>
+                </div>
+            </form>
+
+            <!-- Projects Grid -->
+            <div id="projectsGrid" class="projects-grid">
+                <!-- Projects will be added here dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Email: lemlem.mamo@email.com</p>
+            <p>Phone: +1 (XXX) XXX-XXXX</p>
+            <div class="social-links">
+                <a href="#" class="social-btn">GitHub</a>
+                <a href="#" class="social-btn">LinkedIn</a>
+                <a href="#" class="social-btn">Twitter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Lemlem Mamo. All rights reserved.</p>
+    </footer>
+
+    <script src="MyPortfolio.js"></script>
+</body>
+</html>
